@@ -424,3 +424,10 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# MS BI
+*.dtproj.user
+*.dwproj.user
+*.rptproj.user
+*.rdl.data
+data/*.csv
