@@ -1,0 +1,178 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/30/2026 10:56:24 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="YOGA-K"
+  DTS:CreatorName="YOGA-K\kweru"
+  DTS:DTSID="{FF3773F2-6826-4BDC-952B-927D88BF0EE8}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="1045"
+  DTS:ObjectName="2_ZasilanieHurtowni"
+  DTS:PackageType="5"
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{6A9EDF00-B732-4787-9B1B-DFF5255DC9CD}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost.DW_Aviation]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{25C534F8-ACFE-4C47-B18A-6F52153DE3CA}"
+      DTS:ObjectName="localhost.DW_Aviation">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=DW_Aviation;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-2_ZasilanieHurtowni-{25C534F8-ACFE-4C47-B18A-6F52153DE3CA}localhost.DW_Aviation;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\1_Czyszczenie_Hurtowni"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{346DB912-FC02-485A-AD9A-9966EBB3A751}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="1_Czyszczenie_Hurtowni"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{25C534F8-ACFE-4C47-B18A-6F52153DE3CA}"
+          SQLTask:BypassPrepare="False"
+          SQLTask:SqlStatementSource="IF EXISTS (SELECT 1 FROM [dw].[FACT_TABLE])&#xA;BEGIN&#xA;    DELETE FROM [dw].[FACT_TABLE];&#xA;    DBCC CHECKIDENT ('[dw].[FACT_TABLE]', RESEED, 0);&#xA;END&#xA;&#xA;DELETE FROM [dw].[TIME];&#xA;&#xA;IF EXISTS (SELECT 1 FROM [dw].[PLACE])&#xA;BEGIN&#xA;    DELETE FROM [dw].[PLACE];&#xA;    DBCC CHECKIDENT ('[dw].[PLACE]', RESEED, 0);&#xA;END&#xA;&#xA;DELETE FROM [dw].[DELAY_SEVERITY];&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\2_Ladowanie_Wymiarow"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{99C39748-BFE1-4A20-B243-ABF404CD5293}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="2_Ladowanie_Wymiarow"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{25C534F8-ACFE-4C47-B18A-6F52153DE3CA}"
+          SQLTask:BypassPrepare="False"
+          SQLTask:SqlStatementSource="-- TIME&#xA;WITH Dates AS (&#xA;    SELECT CAST('2014-01-01' AS DATE) AS d&#xA;    UNION ALL&#xA;    SELECT DATEADD(DAY, 1, d)&#xA;    FROM Dates&#xA;    WHERE d &lt; CAST('2026-12-31' AS DATE)&#xA;)&#xA;INSERT INTO [dw].[TIME] (&#xA;    [TIME_ID], [DATE], [YEAR], [MONTH_NUMBER], [MONTH_NAME],&#xA;    [DAY_OF_MONTH], [DAY_OF_WEEK], [DAY_OF_WEEK_NAME], [QUARTER]&#xA;)&#xA;SELECT&#xA;    YEAR(d) * 10000 + MONTH(d) * 100 + DAY(d),&#xA;    d,&#xA;    YEAR(d),&#xA;    MONTH(d),&#xA;    DATENAME(MONTH, d),&#xA;    DAY(d),&#xA;    DATEPART(WEEKDAY, d),&#xA;    DATENAME(WEEKDAY, d),&#xA;    DATEPART(QUARTER, d)&#xA;FROM Dates&#xA;OPTION (MAXRECURSION 0);&#xA;&#xA;-- PLACE&#xA;WITH CleanAirports AS (&#xA;    SELECT&#xA;        LTRIM(RTRIM([APT_ICAO])) AS AIRPORT_CODE,&#xA;        LTRIM(RTRIM([APT_NAME])) AS AIRPORT_NAME,&#xA;        CASE LTRIM(RTRIM([STATE_NAME]))&#xA;            WHEN N'Turkey' THEN N'Turkiye'&#xA;            WHEN N'The former Yugoslav Republic of Macedonia' THEN N'North Macedonia'&#xA;            ELSE LTRIM(RTRIM([STATE_NAME]))&#xA;        END AS AIRPORT_COUNTRY,&#xA;        ROW_NUMBER() OVER (&#xA;            PARTITION BY LTRIM(RTRIM([APT_ICAO]))&#xA;            ORDER BY CASE WHEN [YEAR] = '2025' THEN 0 ELSE TRY_CAST([YEAR] AS INT) END DESC&#xA;        ) AS rn&#xA;    FROM [dw].[stg_flight_delays]&#xA;    WHERE [APT_ICAO] IS NOT NULL AND LTRIM(RTRIM([APT_ICAO])) &lt;&gt; ''&#xA;)&#xA;INSERT INTO [dw].[PLACE] ([AIRPORT_CODE], [AIRPORT_NAME], [AIRPORT_COUNTRY])&#xA;SELECT AIRPORT_CODE, AIRPORT_NAME, AIRPORT_COUNTRY&#xA;FROM CleanAirports&#xA;WHERE rn = 1;&#xA;&#xA;-- DELAY_SEVERITY &#xA;INSERT INTO [dw].[DELAY_SEVERITY] ([DELAY_SEVERITY_ID], [DELAY_SEVERITY])&#xA;VALUES&#xA;    (1, N'No Delay (0 min)'),&#xA;    (2, N'Low (1-60 min)'),&#xA;    (3, N'Medium (61-300 min)'),&#xA;    (4, N'High (301-1000 min)'),&#xA;    (5, N'Severe (&gt;1000 min)');&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\3_Ladowanie_Faktow"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{F90E16B1-E3B5-400B-82D9-540D300A4908}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="3_Ladowanie_Faktow"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{25C534F8-ACFE-4C47-B18A-6F52153DE3CA}"
+          SQLTask:SqlStatementSource="INSERT INTO [dw].[FACT_TABLE] (&#xA;    [TIME_ID],&#xA;    [PLACE_ID],&#xA;    [DELAY_SEVERITY_ID],&#xA;    [DELAY_MINS],&#xA;    [ARRIVALS],&#xA;    [DELAYED_ARRIVALS],&#xA;    [DELAYED_ARRIVALS_OVER_15_MINS],&#xA;    [DLY_A_ACCIDENT],&#xA;    [DLY_C_ATC_CAPACITY],&#xA;    [DLY_D_DEICING],&#xA;    [DLY_E_EQUIP_NON_ATC],&#xA;    [DLY_G_AERODROME_CAPACITY],&#xA;    [DLY_I_STRIKE_ATC],&#xA;    [DLY_M_AIRSPACE_MGMT],&#xA;    [DLY_N_STRIKE_NON_ATC],&#xA;    [DLY_O_OTHER],&#xA;    [DLY_P_SPECIAL_EVENT],&#xA;    [DLY_R_ATC_ROUTEING],&#xA;    [DLY_S_ATC_STAFFING],&#xA;    [DLY_T_EQUIP_ATC],&#xA;    [DLY_V_ENVIRONMENTAL],&#xA;    [DLY_W_WEATHER],&#xA;    [DLY_NA_NOT_SPECIFIED]&#xA;)&#xA;SELECT&#xA;    t.[TIME_ID],&#xA;    p.[PLACE_ID],&#xA;    CASE&#xA;        WHEN ISNULL(TRY_CAST(s.[DLY_APT_ARR_1] AS INT), 0) = 0 THEN 1&#xA;        WHEN ISNULL(TRY_CAST(s.[DLY_APT_ARR_1] AS INT), 0) &lt;= 60 THEN 2&#xA;        WHEN ISNULL(TRY_CAST(s.[DLY_APT_ARR_1] AS INT), 0) &lt;= 300 THEN 3&#xA;        WHEN ISNULL(TRY_CAST(s.[DLY_APT_ARR_1] AS INT), 0) &lt;= 1000 THEN 4&#xA;        ELSE 5&#xA;    END AS [DELAY_SEVERITY_ID],&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[FLT_ARR_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[FLT_ARR_1_DLY] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[FLT_ARR_1_DLY_15] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_A_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_C_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_D_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_E_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_G_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_I_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_M_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_N_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_O_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_P_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_R_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_S_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_T_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_V_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_W_1] AS INT), 0),&#xA;    ISNULL(TRY_CAST(s.[DLY_APT_ARR_NA_1] AS INT), 0)&#xA;FROM [dw].[stg_flight_delays] s&#xA;INNER JOIN [dw].[TIME] t&#xA;    ON t.[DATE] = TRY_CAST(LEFT(LTRIM(RTRIM(s.[FLT_DATE])), 10) AS DATE)&#xA;INNER JOIN [dw].[PLACE] p&#xA;    ON p.[AIRPORT_CODE] = LTRIM(RTRIM(s.[APT_ICAO]));&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{C686EDB6-9AAC-4CCE-B466-F255AC417816}"
+      DTS:From="Package\1_Czyszczenie_Hurtowni"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\2_Ladowanie_Wymiarow" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{71A6E936-7EC4-4E90-B7E0-DA5C372689BA}"
+      DTS:From="Package\2_Ladowanie_Wymiarow"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\3_Ladowanie_Faktow" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="193.6,41.6"
+          Id="Package\1_Czyszczenie_Hurtowni"
+          TopLeft="155.714286045761,224.823529214698" />
+        <NodeLayout
+          Size="195.2,41.6"
+          Id="Package\2_Ladowanie_Wymiarow"
+          TopLeft="407.142858009557,225.588235096381" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="349.314286045761,246.00588215554">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="57.8285719637967,0"
+              Start="0,0"
+              End="50.3285719637967,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="50.3285719637967,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="180,41.6"
+          Id="Package\3_Ladowanie_Faktow"
+          TopLeft="652.142858531098,221.764705687968" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="602.342858009557,244.476470392174">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="49.8000005215412,0"
+              Start="0,0"
+              End="42.3000005215412,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="42.3000005215412,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

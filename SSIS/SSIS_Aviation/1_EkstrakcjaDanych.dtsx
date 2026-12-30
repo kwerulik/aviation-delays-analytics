@@ -1,0 +1,1689 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/29/2026 2:11:09 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="YOGA-K"
+  DTS:CreatorName="YOGA-K\kweru"
+  DTS:DTSID="{A399E2F7-CC05-4C91-8634-BBD1CF14105C}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="1045"
+  DTS:ObjectName="Package1"
+  DTS:PackageType="5"
+  DTS:VersionBuild="5"
+  DTS:VersionGUID="{1609197E-7E6D-4C5C-9F1D-2A22B9E5C6E5}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[CSV_FlightDelays]"
+      DTS:CreationName="MULTIFLATFILE"
+      DTS:DTSID="{68FBF89A-DA4F-45E9-A735-21D6BB4AF74C}"
+      DTS:ObjectName="CSV_FlightDelays">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1045"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\aviation-delays-analytics\data\apt_dly_*.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="YEAR"
+              DTS:DTSID="{73E07D52-01E1-4911-9CF3-3C61055E5C07}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="MONTH_NUM"
+              DTS:DTSID="{CA1FA799-84F5-47B9-BF2E-6ECFB45FF39F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="MONTH_MON"
+              DTS:DTSID="{DD8A18CC-5BC1-464E-B2AC-2CA8B629C2C4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="FLT_DATE"
+              DTS:DTSID="{8817827B-3946-44B8-9D2B-23230C048D8A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="APT_ICAO"
+              DTS:DTSID="{2A95AF20-5288-4B75-89A3-195562A959EC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="APT_NAME"
+              DTS:DTSID="{523B311E-28CB-4431-8335-666EC653CCAB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="STATE_NAME"
+              DTS:DTSID="{DDE0BDEE-6819-480F-B805-0866BEF3952F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="FLT_ARR_1"
+              DTS:DTSID="{C7417E83-3D0D-4534-AF8C-A0CA2248622F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_1"
+              DTS:DTSID="{6A4342FE-7D9F-4442-A45E-7AE8A7C92D59}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_A_1"
+              DTS:DTSID="{274EFC91-C5C5-4012-9C18-E96E0EFA1A7C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_C_1"
+              DTS:DTSID="{104CE637-6296-4AB5-9EDA-FB2E7D9153E0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_D_1"
+              DTS:DTSID="{F348B327-3BB0-41BB-83D1-B889DE6B65B9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_E_1"
+              DTS:DTSID="{09F6A32D-3A0F-463A-96A5-6863059CF0D7}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_G_1"
+              DTS:DTSID="{D0099B60-8BC4-4BBA-9EFE-F77D9420B352}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_I_1"
+              DTS:DTSID="{9B90D92C-8FD9-48F9-83B3-9F58669385FC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_M_1"
+              DTS:DTSID="{282C57EA-57C9-4E39-9DBF-F85E22503B52}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_N_1"
+              DTS:DTSID="{C9199ED7-FC5F-437C-BCFD-F7F36758B74E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_O_1"
+              DTS:DTSID="{D6088C55-BD75-48D7-B121-B54ACDCC7E99}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_P_1"
+              DTS:DTSID="{017FAEC0-655C-4580-893C-AD0EA728A45A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_R_1"
+              DTS:DTSID="{BDA7BBA3-ADCD-4B18-B0F8-AD32EFCAC47F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_S_1"
+              DTS:DTSID="{E76040DE-89F3-4E6B-A43B-1A088B3948B0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_T_1"
+              DTS:DTSID="{36B37812-AB6B-4AC8-A8B9-30C9AAFAF249}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_V_1"
+              DTS:DTSID="{11941745-E905-4F14-8A68-675AAD27F744}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_W_1"
+              DTS:DTSID="{2E6E4F44-8673-45FE-8552-C4DEECB8D15A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="DLY_APT_ARR_NA_1"
+              DTS:DTSID="{91348431-8F9B-42C7-9726-2BB3C4DB5654}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="FLT_ARR_1_DLY"
+              DTS:DTSID="{EE85AC05-A502-420D-9A54-6FEEFF35FED9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="FLT_ARR_1_DLY_15"
+              DTS:DTSID="{166BF047-1369-4506-86F5-AAD6E2066955}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ATFM_VERSION"
+              DTS:DTSID="{CDD8583C-2B83-4F69-BC23-983C1D84F8F1}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost.DW_Aviation]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{421CD4B4-C350-4D51-8FEA-49AD8E6EAF1B}"
+      DTS:ObjectName="localhost.DW_Aviation">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=DW_Aviation;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Package1-{421CD4B4-C350-4D51-8FEA-49AD8E6EAF1B}localhost.DW_Aviation;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Czyszczenie_Staging"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{1D6790BB-9E51-4392-BEA2-24BC4B3D3CA9}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Czyszczenie_Staging"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{421CD4B4-C350-4D51-8FEA-49AD8E6EAF1B}"
+          SQLTask:BypassPrepare="False"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE [dw].[stg_flight_delays]" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Zaladowanie_CSV"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{006A7152-5E1D-42FF-A795-0AC18AC1DDE9}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Zaladowanie_CSV"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Zaladowanie_CSV\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1045"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Zaladowanie_CSV\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[CSV_FlightDelays]"
+                  connectionManagerRefId="Package.ConnectionManagers[CSV_FlightDelays]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[YEAR]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[YEAR]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[YEAR]"
+                      name="YEAR"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[MONTH_NUM]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[MONTH_NUM]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[MONTH_NUM]"
+                      name="MONTH_NUM"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[MONTH_MON]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[MONTH_MON]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[MONTH_MON]"
+                      name="MONTH_MON"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_DATE]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_DATE]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_DATE]"
+                      name="FLT_DATE"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[APT_ICAO]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[APT_ICAO]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[APT_ICAO]"
+                      name="APT_ICAO"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[APT_NAME]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[APT_NAME]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[APT_NAME]"
+                      name="APT_NAME"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[STATE_NAME]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[STATE_NAME]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[STATE_NAME]"
+                      name="STATE_NAME"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_ARR_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1]"
+                      name="FLT_ARR_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_1]"
+                      name="DLY_APT_ARR_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_A_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_A_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_A_1]"
+                      name="DLY_APT_ARR_A_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_C_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_C_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_C_1]"
+                      name="DLY_APT_ARR_C_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_D_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_D_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_D_1]"
+                      name="DLY_APT_ARR_D_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_E_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_E_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_E_1]"
+                      name="DLY_APT_ARR_E_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_G_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_G_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_G_1]"
+                      name="DLY_APT_ARR_G_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_I_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_I_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_I_1]"
+                      name="DLY_APT_ARR_I_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_M_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_M_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_M_1]"
+                      name="DLY_APT_ARR_M_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_N_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_N_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_N_1]"
+                      name="DLY_APT_ARR_N_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_O_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_O_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_O_1]"
+                      name="DLY_APT_ARR_O_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_P_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_P_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_P_1]"
+                      name="DLY_APT_ARR_P_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_R_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_R_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_R_1]"
+                      name="DLY_APT_ARR_R_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_S_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_S_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_S_1]"
+                      name="DLY_APT_ARR_S_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_T_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_T_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_T_1]"
+                      name="DLY_APT_ARR_T_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_V_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_V_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_V_1]"
+                      name="DLY_APT_ARR_V_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_W_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_W_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_W_1]"
+                      name="DLY_APT_ARR_W_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_NA_1]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_NA_1]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_NA_1]"
+                      name="DLY_APT_ARR_NA_1"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1_DLY]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_ARR_1_DLY]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1_DLY]"
+                      name="FLT_ARR_1_DLY"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1_DLY_15]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_ARR_1_DLY_15]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1_DLY_15]"
+                      name="FLT_ARR_1_DLY_15"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[ATFM_VERSION]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[ATFM_VERSION]"
+                      length="50"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[ATFM_VERSION]"
+                      name="ATFM_VERSION"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[YEAR]"
+                      dataType="wstr"
+                      length="50"
+                      name="YEAR" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[MONTH_NUM]"
+                      dataType="wstr"
+                      length="50"
+                      name="MONTH_NUM" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[MONTH_MON]"
+                      dataType="wstr"
+                      length="50"
+                      name="MONTH_MON" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_DATE]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_DATE" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[APT_ICAO]"
+                      dataType="wstr"
+                      length="50"
+                      name="APT_ICAO" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[APT_NAME]"
+                      dataType="wstr"
+                      length="50"
+                      name="APT_NAME" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[STATE_NAME]"
+                      dataType="wstr"
+                      length="50"
+                      name="STATE_NAME" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_ARR_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_ARR_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_A_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_A_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_C_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_C_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_D_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_D_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_E_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_E_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_G_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_G_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_I_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_I_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_M_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_M_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_N_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_N_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_O_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_O_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_P_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_P_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_R_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_R_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_S_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_S_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_T_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_T_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_V_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_V_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_W_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_W_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[DLY_APT_ARR_NA_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_NA_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_ARR_1_DLY]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_ARR_1_DLY" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[FLT_ARR_1_DLY_15]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_ARR_1_DLY_15" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[ATFM_VERSION]"
+                      dataType="wstr"
+                      length="50"
+                      name="ATFM_VERSION" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Zaladowanie_CSV\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dw].[stg_flight_delays]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1250</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Zaladowanie_CSV\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DW_Aviation]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DW_Aviation]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[YEAR]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="YEAR"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[YEAR]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[YEAR]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[MONTH_NUM]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="MONTH_NUM"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[MONTH_NUM]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[MONTH_NUM]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[MONTH_MON]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="MONTH_MON"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[MONTH_MON]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[MONTH_MON]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[FLT_DATE]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="FLT_DATE"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_DATE]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_DATE]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[APT_ICAO]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="APT_ICAO"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[APT_ICAO]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[APT_ICAO]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[APT_NAME]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="APT_NAME"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[APT_NAME]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[APT_NAME]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[STATE_NAME]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="STATE_NAME"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[STATE_NAME]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[STATE_NAME]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[FLT_ARR_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="FLT_ARR_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_ARR_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_A_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_A_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_A_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_A_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_C_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_C_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_C_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_C_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_D_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_D_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_D_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_D_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_E_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_E_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_E_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_E_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_G_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_G_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_G_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_G_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_I_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_I_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_I_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_I_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_M_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_M_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_M_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_M_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_N_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_N_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_N_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_N_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_O_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_O_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_O_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_O_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_P_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_P_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_P_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_P_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_R_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_R_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_R_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_R_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_S_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_S_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_S_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_S_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_T_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_T_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_T_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_T_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_V_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_V_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_V_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_V_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_W_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_W_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_W_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_W_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DLY_APT_ARR_NA_1]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DLY_APT_ARR_NA_1"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_NA_1]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[DLY_APT_ARR_NA_1]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[FLT_ARR_1_DLY]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="FLT_ARR_1_DLY"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_ARR_1_DLY]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1_DLY]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[FLT_ARR_1_DLY_15]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="FLT_ARR_1_DLY_15"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_ARR_1_DLY_15]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[FLT_ARR_1_DLY_15]" />
+                    <inputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[ATFM_VERSION]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="ATFM_VERSION"
+                      externalMetadataColumnId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ATFM_VERSION]"
+                      lineageId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output].Columns[ATFM_VERSION]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[YEAR]"
+                      dataType="wstr"
+                      length="50"
+                      name="YEAR" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[MONTH_NUM]"
+                      dataType="wstr"
+                      length="50"
+                      name="MONTH_NUM" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[MONTH_MON]"
+                      dataType="wstr"
+                      length="50"
+                      name="MONTH_MON" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_DATE]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_DATE" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[APT_ICAO]"
+                      dataType="wstr"
+                      length="50"
+                      name="APT_ICAO" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[APT_NAME]"
+                      dataType="wstr"
+                      length="150"
+                      name="APT_NAME" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[STATE_NAME]"
+                      dataType="wstr"
+                      length="150"
+                      name="STATE_NAME" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_ARR_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_ARR_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_A_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_A_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_C_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_C_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_D_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_D_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_E_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_E_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_G_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_G_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_I_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_I_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_M_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_M_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_N_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_N_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_O_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_O_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_P_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_P_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_R_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_R_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_S_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_S_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_T_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_T_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_V_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_V_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_W_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_W_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DLY_APT_ARR_NA_1]"
+                      dataType="wstr"
+                      length="50"
+                      name="DLY_APT_ARR_NA_1" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_ARR_1_DLY]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_ARR_1_DLY" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FLT_ARR_1_DLY_15]"
+                      dataType="wstr"
+                      length="50"
+                      name="FLT_ARR_1_DLY_15" />
+                    <externalMetadataColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ATFM_VERSION]"
+                      dataType="wstr"
+                      length="50"
+                      name="ATFM_VERSION" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Zaladowanie_CSV\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Zaladowanie_CSV\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Zaladowanie_CSV\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Zaladowanie_CSV\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Zaladowanie_CSV.Paths[Flat File Source Output]"
+              endId="Package\Zaladowanie_CSV\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Output"
+              startId="Package\Zaladowanie_CSV\Flat File Source.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{E06E25EA-E001-46AB-8327-197E960D0127}"
+      DTS:From="Package\Czyszczenie_Staging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Zaladowanie_CSV" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="174.4,41.6"
+          Id="Package\Czyszczenie_Staging"
+          TopLeft="243.571429089928,185.0588233672" />
+        <NodeLayout
+          Size="161.6,41.6"
+          Id="Package\Zaladowanie_CSV"
+          TopLeft="482.142858169213,188.882352775614" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="417.971429089928,207.770588071407">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="64.1714290792843,0"
+              Start="0,0"
+              End="56.6714290792843,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="56.6714290792843,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Zaladowanie_CSV">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package\Zaladowanie_CSV\Flat File Source"
+          TopLeft="259.285714837666,211.823529226093" />
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\Zaladowanie_CSV\OLE DB Destination"
+          TopLeft="552.85714403403,211.823529226093" />
+        <EdgeLayout
+          Id="Package\Zaladowanie_CSV.Paths[Flat File Source Output]"
+          TopLeft="409.685714837666,232.623529226093">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="143.171429196365,0"
+              Start="0,0"
+              End="135.671429196365,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="135.671429196365,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Zaladowanie_CSV\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
