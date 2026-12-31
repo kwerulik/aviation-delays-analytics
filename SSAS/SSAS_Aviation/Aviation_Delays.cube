@@ -1,0 +1,864 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="4bed97fd-29ff-421c-b191-f1d4c24fc47c" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Aviation_Delays</ID>
+  <Name>Aviation_Delays</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="8" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-9798" scrolltop="-2048" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="18457" y="23262" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01ee00009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FACT_TABLE" left="-44" top="6125" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="6392" height="8938" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000f8180000ea220000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_FACT_TABLE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="TIME" left="1088" top="0" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="4255" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00009f100000da120000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_TIME" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DELAY_SEVERITY" left="1375" top="16319" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="4064" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000e00f000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DELAY_SEVERITY" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="PLACE" left="8812" top="8392" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3979" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00008b0f00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_PLACE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1202" top="14763" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="955" height="2056" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FACT_TABL__DELAY__46E78A0C]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="1" sourceattachpoint="0" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1757" y="16319" />
+              <point x="1757" y="15691" />
+              <point x="1502" y="15691" />
+              <point x="1502" y="15063" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6048" top="9326" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3064" height="1018" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FACT_TABL__PLACE__45F365D3]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="1" sourceattachpoint="18" destattachpoint="35" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="8812" y="9725" />
+              <point x="7612" y="9725" />
+              <point x="7612" y="10044" />
+              <point x="6348" y="10044" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2816" top="4327" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="799" height="2098" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FACT_TABL__TIME___44FF419A]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="1" sourceattachpoint="7" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3215" y="4826" />
+              <point x="3215" y="5725" />
+              <point x="3152" y="5725" />
+              <point x="3152" y="6125" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-9798</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2048</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-44</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Translations>
+    <Translation dwd:design-time-name="4211828f-0f4e-40e7-b3bb-00d69645c489">
+      <Language>1045</Language>
+      <Caption>Opóźnienia lotnicze</Caption>
+    </Translation>
+    <Translation dwd:design-time-name="d0f2fb8d-d99f-4054-86c8-b72592aa2fe5">
+      <Language>1033</Language>
+      <Caption>Aviation Delays</Caption>
+    </Translation>
+  </Translations>
+  <Dimensions>
+    <Dimension dwd:design-time-name="5b242e3f-bf46-4914-85b8-78f3015eb2fe">
+      <ID>DELAY SEVERITY</ID>
+      <Name>DELAY SEVERITY</Name>
+      <Translations>
+        <Translation dwd:design-time-name="2f17d42f-f534-4c4f-9e2c-bf3314538644">
+          <Language>1045</Language>
+          <Caption>Skala opóźnienia</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="bcfd5242-3dac-4788-9588-9bd56a1bbed9">
+          <Language>1033</Language>
+          <Caption>Delay Severity</Caption>
+        </Translation>
+      </Translations>
+      <DimensionID>DELAY SEVERITY</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="32bff533-2b12-45d4-af7a-bd49c2654ead">
+          <AttributeID>DELAY SEVERITY ID</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="7c0c0a25-caf9-4539-80fc-ca60f68facca">
+      <ID>PLACE</ID>
+      <Name>PLACE</Name>
+      <Translations>
+        <Translation dwd:design-time-name="edc4b674-606d-4918-aef7-6a8a311e9324">
+          <Language>1045</Language>
+          <Caption>Lokalizacja</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="873e6680-f316-4f08-ad1b-41df1859bf77">
+          <Language>1033</Language>
+          <Caption>Location</Caption>
+        </Translation>
+      </Translations>
+      <DimensionID>PLACE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="21d9382a-5dcf-49f8-94ec-d1a0af257204">
+          <AttributeID>PLACE ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="84e4c27f-8198-4000-a83e-f665422056c2">
+          <AttributeID>REGION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4319760f-fd60-43e7-811f-298e7767c7fb">
+          <AttributeID>AIRPORT COUNTRY</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3f318f75-22ec-4606-8d16-e25544c9a6ea">
+          <AttributeID>AIRPORT CODE</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="c875dcb4-0358-4c38-af96-ad915a10a011">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="26d356a3-cd4a-4bb7-b31e-8a06e919aeb1">
+      <ID>TIME</ID>
+      <Name>TIME</Name>
+      <Translations>
+        <Translation dwd:design-time-name="35c18d3f-43b2-4e6e-92f9-a37f207b73fe">
+          <Language>1045</Language>
+          <Caption>Czas</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="1b682bbc-26cf-470b-88ab-61cb784c395d">
+          <Language>1033</Language>
+          <Caption>Time</Caption>
+        </Translation>
+      </Translations>
+      <DimensionID>TIME</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="e60cb986-31cf-4bb6-b49e-e929ed4ae367">
+          <AttributeID>TIME ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5dcb4b22-09a4-457d-8cf4-731c0f3bd650">
+          <AttributeID>YEAR</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="34e59083-8398-4318-bd1d-7b8a02cd246d">
+          <AttributeID>QUARTER</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a0096f69-240e-4695-93f8-b5048c412e85">
+          <AttributeID>MONTH NUMBER</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a6862c2d-4268-4156-a17d-3922a472318e">
+          <AttributeID>DAY OF MONTH</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="df2778c6-7df8-4bfd-bdfd-293650ee3c8a">
+          <AttributeID>DAY OF WEEK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="70eca656-551a-4436-aa19-6e950b8edfa1">
+          <AttributeID>DAY TYPE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a2acaffb-d207-4f5b-b032-c67caaa19a7f">
+          <AttributeID>SEASON</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="94549e2c-0175-4add-88e0-a4a27137ce7b">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="5dea2b93-d8b6-4aed-9e12-fd8563a20fa6">
+      <ID>FACT TABLE</ID>
+      <Name>FACT TABLE</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Translations>
+        <Translation dwd:design-time-name="7e3a1fb9-8279-4e49-9e44-0cbd2a6d9b5e">
+          <Language>1045</Language>
+          <Caption>Statystyki opóźnień</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="3231ef36-5ca5-4d0d-87fc-4bc7306a0b8c">
+          <Language>1033</Language>
+          <Caption>Delay Statistics</Caption>
+        </Translation>
+      </Translations>
+      <Measures>
+        <Measure dwd:design-time-name="5b8baf02-701d-45f8-aa82-855f76ecd7f7">
+          <ID>DELAY MINS</ID>
+          <Name>DELAY MINS</Name>
+          <Source dwd:design-time-name="3fbd742b-8a42-4d9b-98c7-45dd8fa092f7">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="bf0b35cf-f327-466e-9cd0-5f9d6694687e">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DELAY_MINS</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="da77e9cd-64e4-44d7-a8c5-2a45cbefee44">
+              <Language>1045</Language>
+              <Caption>Łączne opóźnienie [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="13bcb3f9-9b83-46c4-af59-faf2666cc9a9">
+              <Language>1033</Language>
+              <Caption>Total Delay [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="bea801ca-3e7c-479f-9979-a2d04bd7a8cf">
+          <ID>ARRIVALS</ID>
+          <Name>ARRIVALS</Name>
+          <Source dwd:design-time-name="d4cc0240-fd34-4767-86d1-f68aa0f7c12e">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="4f70058b-9094-4b2c-89e6-be526ce42639">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>ARRIVALS</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="2bc9825f-2a9a-4c97-bdb6-9ac66c10cdd6">
+              <Language>1045</Language>
+              <Caption>Liczba przylotów</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="5538fdd2-9f82-4278-8893-acf0f53183b6">
+              <Language>1033</Language>
+              <Caption>Total Arrivals</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="d65a755c-bf8f-43fa-b8b8-b76ae4889a89">
+          <ID>DELAYED ARRIVALS</ID>
+          <Name>DELAYED ARRIVALS</Name>
+          <Source dwd:design-time-name="fd1cc5bd-bda2-4dd8-878a-9788374e5c71">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="21a33135-3f45-424c-8afd-3042908a9dfe">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DELAYED_ARRIVALS</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="81b8d890-2b4e-40fe-8b61-6985c250c3e3">
+              <Language>1045</Language>
+              <Caption>Opóźnione przyloty</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="60afae13-1be8-4aba-8b0d-484ca82eb046">
+              <Language>1033</Language>
+              <Caption>Delayed Arrivals</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="b87e5028-c54d-4fa0-a414-2cfe6c0cb59a">
+          <ID>DELAYED ARRIVALS OVER 15 MINS</ID>
+          <Name>DELAYED ARRIVALS OVER 15 MINS</Name>
+          <Source dwd:design-time-name="acffd715-6956-4f3b-aca7-99ba3484e7f2">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6c57d55e-5e5a-461e-b38c-ced62b95a046">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DELAYED_ARRIVALS_OVER_15_MINS</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="dd66f88a-ab3d-4106-b34a-8f3b11469e4a">
+              <Language>1045</Language>
+              <Caption>Opóźnione przyloty &gt; 15 min</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="8fd8c1ae-2ba9-471b-a210-6d403c5d105c">
+              <Language>1033</Language>
+              <Caption>Delayed Arrivals &gt;15 min</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="62600fe6-988b-4542-8f11-7172a2f5e89e">
+          <ID>DLY A ACCIDENT</ID>
+          <Name>DLY A ACCIDENT</Name>
+          <Source dwd:design-time-name="a0e42bbb-4f39-4514-ace8-2eedf8feef38">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="40ccf6a6-67bc-479b-b326-5bac0c2760cc">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_A_ACCIDENT</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="e279c3d6-15cc-41a2-9af6-ba980af42af7">
+              <Language>1045</Language>
+              <Caption>Wypadki i incydenty [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="9ad1de2c-399a-4d2f-a0f8-4cf65e33e602">
+              <Language>1033</Language>
+              <Caption>Accidents &amp; Incidents [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="7d1353e4-ca2f-473f-a24a-4a05ee2ab7fd">
+          <ID>DLY C ATC CAPACITY</ID>
+          <Name>DLY C ATC CAPACITY</Name>
+          <Source dwd:design-time-name="b76c0a94-ce86-4c12-9140-8346b0cb3037">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="309806d9-deda-48b2-ba88-687952afcb43">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_C_ATC_CAPACITY</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="a53c6fe2-1efc-4551-bcaa-3201532f0e5a">
+              <Language>1045</Language>
+              <Caption>Przepustowość ATC [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="19d4d8b7-2699-48e0-ab7a-e3c7b99163fc">
+              <Language>1033</Language>
+              <Caption>ATC Capacity [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="944f9631-c06a-443d-8a3a-6d8b5473e231">
+          <ID>DLY D DEICING</ID>
+          <Name>DLY D DEICING</Name>
+          <Source dwd:design-time-name="4b68d69c-2f09-4429-9577-a525f88c1736">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6154f6bf-acc6-47ac-a0cd-8c52515ef723">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_D_DEICING</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="5c112deb-4282-4c3e-8782-5569d75f95e9">
+              <Language>1045</Language>
+              <Caption>Odladzanie [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="5dba7aeb-ce03-4671-bb51-4f32a8353f57">
+              <Language>1033</Language>
+              <Caption>De-icing [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="3a768d74-46bf-4ddb-b281-b09ac6bba435">
+          <ID>DLY E EQUIP NON ATC</ID>
+          <Name>DLY E EQUIP NON ATC</Name>
+          <Source dwd:design-time-name="d427d869-5bb9-4940-a0cc-ee669cabf16c">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="4fdd0896-a457-4f65-8275-47babd05e19d">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_E_EQUIP_NON_ATC</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="88ec0139-1038-4076-a53e-dfb5dba4a8d5">
+              <Language>1045</Language>
+              <Caption>Awaria sprzętu (poza ATC) [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="4a85cde3-6112-4574-9583-e177eda9f255">
+              <Language>1033</Language>
+              <Caption>Non-ATC Equipment [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="882031e7-8f01-4cc1-b18e-3cc927990cf3">
+          <ID>DLY G AERODROME CAPACITY</ID>
+          <Name>DLY G AERODROME CAPACITY</Name>
+          <Source dwd:design-time-name="cb7a9d86-f28e-4513-93bc-cdf6620f19ee">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5c247fe1-d5de-48e0-8085-b559af4dc69c">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_G_AERODROME_CAPACITY</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="064e9f18-aa10-4c3e-877a-817a9aeb09a1">
+              <Language>1045</Language>
+              <Caption>Przepustowość lotniska [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="d2e576b6-a320-41fc-bf9d-538a0a137a12">
+              <Language>1033</Language>
+              <Caption>Aerodrome Capacity [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="8a8003a8-edc4-4d56-9c50-8092d17c9e0d">
+          <ID>DLY I STRIKE ATC</ID>
+          <Name>DLY I STRIKE ATC</Name>
+          <Source dwd:design-time-name="e18fb6dc-7405-4b78-b14d-8eedad2e00b3">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d66fdac3-110f-4089-85e0-b6d5d54abf20">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_I_STRIKE_ATC</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="095faef7-42f3-4406-a7b4-4f6522319193">
+              <Language>1045</Language>
+              <Caption>Strajk ATC [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="d37456ea-94ee-4d15-9987-c6135a2ffde4">
+              <Language>1033</Language>
+              <Caption>ATC Strike [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="c329768a-94f0-4587-a6b0-78affdffbc87">
+          <ID>DLY M AIRSPACE MGMT</ID>
+          <Name>DLY M AIRSPACE MGMT</Name>
+          <Source dwd:design-time-name="0cabaca8-f4f3-4375-828f-989a4a8b5cf1">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cd0e2ad1-d483-4134-8446-cbc6dce980bf">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_M_AIRSPACE_MGMT</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="8ded83c5-3b27-4954-88a4-9c29b37c7c37">
+              <Language>1045</Language>
+              <Caption>Zarządzanie przestrzenią [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="bec5dce3-150f-4237-8480-6ad68a391f4a">
+              <Language>1033</Language>
+              <Caption>Airspace Management [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="20330af3-db62-425f-94da-9cab758d4276">
+          <ID>DLY N STRIKE NON ATC</ID>
+          <Name>DLY N STRIKE NON ATC</Name>
+          <Source dwd:design-time-name="f9feb936-358b-4005-8fed-bc0122f4a891">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d665fceb-f788-4523-845c-7324fce36be5">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_N_STRIKE_NON_ATC</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="7adfc71b-b3ed-4201-8ea3-11f6ebd57e27">
+              <Language>1045</Language>
+              <Caption>Strajk (poza ATC) [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="956bd68a-d4e2-4852-93b7-6be04ed05909">
+              <Language>1033</Language>
+              <Caption>Non-ATC Strike [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="7f669388-b1a9-40a3-b270-154e908bf89b">
+          <ID>DLY O OTHER</ID>
+          <Name>DLY O OTHER</Name>
+          <Source dwd:design-time-name="10aabfec-fa07-42a9-9ca0-11cd281249d8">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b0f86b7f-b6c3-4802-bc06-93c23f9fd121">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_O_OTHER</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="bbc89b36-bd66-498f-814c-9029c89ddce3">
+              <Language>1045</Language>
+              <Caption>Inne przyczyny [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="06f59356-33f7-4639-9f02-6fd1854850e4">
+              <Language>1033</Language>
+              <Caption>Other Causes [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="339b72bb-b6a8-4356-9a08-2ff4705623bd">
+          <ID>DLY P SPECIAL EVENT</ID>
+          <Name>DLY P SPECIAL EVENT</Name>
+          <Source dwd:design-time-name="6e3dedb8-b475-44ea-a79b-7fe741c8150a">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="01356c40-0995-4478-94e6-6e5f99c6039e">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_P_SPECIAL_EVENT</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="ce464caa-251c-4f3b-849e-f0f26b8f3562">
+              <Language>1045</Language>
+              <Caption>Wydarzenia specjalne [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="6d48ac60-39b8-4684-990f-ec7d02a89a92">
+              <Language>1033</Language>
+              <Caption>Other Causes [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="d69a4a9a-0875-4fc9-abe0-98fc17a690fe">
+          <ID>DLY R ATC ROUTEING</ID>
+          <Name>DLY R ATC ROUTEING</Name>
+          <Source dwd:design-time-name="22d81dd2-b023-453c-b3bc-4f960e37a3a7">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6a64f993-4f74-4af4-beef-81e78910a796">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_R_ATC_ROUTEING</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="b7f623ce-3b15-44c8-a58f-1f508f257d6c">
+              <Language>1045</Language>
+              <Caption>Trasy lotnicze ATC [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="9372a963-6a05-451a-b709-c4371110a3e2">
+              <Language>1033</Language>
+              <Caption>ATC Routeing [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="1685075b-9374-42da-8a64-40af240e74e1">
+          <ID>DLY S ATC STAFFING</ID>
+          <Name>DLY S ATC STAFFING</Name>
+          <Source dwd:design-time-name="4c02c056-eb03-4fe4-bf85-a5bc75f5594a">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e672d410-d6d0-4320-8709-bf26f23aed8d">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_S_ATC_STAFFING</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="cde9a7c5-98b0-42fe-8c90-1a86edb71c5e">
+              <Language>1045</Language>
+              <Caption>Braki kadrowe ATC [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="5fe282f5-3dfd-4d0c-b294-5b518be30467">
+              <Language>1033</Language>
+              <Caption>ATC Staffing [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="3c00f5fe-ce76-4767-90ce-86fdec82c4c5">
+          <ID>DLY T EQUIP ATC</ID>
+          <Name>DLY T EQUIP ATC</Name>
+          <Source dwd:design-time-name="be1bb727-daf6-44e6-94c7-8d5087687325">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="0083bb89-8f94-4f41-b869-da381225735f">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_T_EQUIP_ATC</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="598ba1b2-6503-4864-aef9-b27d6fe63d4b">
+              <Language>1045</Language>
+              <Caption>Awaria sprzętu ATC [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="1c2521b7-c6e7-4714-bfe8-d96765f1d180">
+              <Language>1033</Language>
+              <Caption>ATC Equipment [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="6172a913-13a7-4296-bf79-728054f61cb0">
+          <ID>DLY V ENVIRONMENTAL</ID>
+          <Name>DLY V ENVIRONMENTAL</Name>
+          <Source dwd:design-time-name="78511f84-5394-4512-af28-86a4eeb6e97f">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a0ebad66-758b-4a35-979f-099bce5f5095">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_V_ENVIRONMENTAL</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="894545dc-4c07-4746-908a-f0795e4c81a7">
+              <Language>1045</Language>
+              <Caption>Kwestie środowiskowe [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="e0899f93-6cb6-44ce-94bd-56928fa63bf7">
+              <Language>1033</Language>
+              <Caption>Environmental Issues [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="2484485e-7720-47b0-b197-bd668e9cd79d">
+          <ID>DLY W WEATHER</ID>
+          <Name>DLY W WEATHER</Name>
+          <Source dwd:design-time-name="248de495-36f8-4c1b-9ae4-6ad84c863d10">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="86832df8-33a8-4091-86be-c0780b6f4501">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_W_WEATHER</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="85f72ae7-02f9-44cc-9fef-884cc46a5bce">
+              <Language>1045</Language>
+              <Caption>Pogoda [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="d6533046-3954-4b7e-b599-1f8e3c87069c">
+              <Language>1033</Language>
+              <Caption>Weather [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="67957075-43aa-4aa4-bcd3-a5f70e189138">
+          <ID>DLY NA NOT SPECIFIED</ID>
+          <Name>DLY NA NOT SPECIFIED</Name>
+          <Source dwd:design-time-name="132a7dcd-9d80-40ae-8824-01a70a1705a6">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7cea539f-22c6-4524-8b0d-7ea6d9abe7ba">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DLY_NA_NOT_SPECIFIED</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="0a5f967d-9808-4dea-91f9-e0267ff86bb0">
+              <Language>1045</Language>
+              <Caption>Nieokreślone [min]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="5e4f6688-02c8-4a53-856d-2a4c0658b579">
+              <Language>1033</Language>
+              <Caption>Not Specified [min]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="2dd51681-d18d-4ad6-a516-93128262d805">
+          <ID>DELAY HOURS</ID>
+          <Name>DELAY HOURS</Name>
+          <Source dwd:design-time-name="7d98e8e2-7683-4080-87a3-ff29de9985fc">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b76bf7f0-5d9a-4159-9cf3-7d3c3510fc70">
+              <TableID>dw_FACT_TABLE</TableID>
+              <ColumnID>DELAY_HOURS</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0.00</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="e29c9d8a-6983-4e1c-b7ee-7ea75317feb8">
+              <Language>1045</Language>
+              <Caption>Łączne opóźnienie [godz.]</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="6b704385-01b4-479c-bb1c-d43b19ec3b0d">
+              <Language>1033</Language>
+              <Caption>Total Delay [hours]</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="d551516c-0cb9-451b-b964-87aeb5338984">
+          <ID>FACT TABLE Count</ID>
+          <Name>FACT TABLE Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="f937527a-e221-4232-ac10-c6a1c86bde64">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="e224c857-4d69-421b-8171-ebf1db2c1d6d">
+              <TableID>dw_FACT_TABLE</TableID>
+            </Source>
+          </Source>
+          <FormatString>#,##0</FormatString>
+          <Translations>
+            <Translation dwd:design-time-name="1a02026b-8e07-47cc-ac8b-1ac172019899">
+              <Language>1045</Language>
+              <Caption>Liczba rekordów</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="94f48560-27c6-4ce5-af0f-120e310de235">
+              <Language>1033</Language>
+              <Caption>Record Count</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="31888990-97f0-415a-9a94-4bf014091805">
+          <CubeDimensionID>DELAY SEVERITY</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e98aa010-b9db-4e55-a323-5eff2d565d61">
+              <AttributeID>DELAY SEVERITY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="7684583e-8c3e-4d3b-8b5d-9b3ab3fa9f7a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8b996285-179d-429e-a2f2-5bdf03a211ee">
+                    <TableID>dw_FACT_TABLE</TableID>
+                    <ColumnID>DELAY_SEVERITY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4f567b87-a4ee-488f-9bd5-fdce7f73346f">
+          <CubeDimensionID>PLACE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="11d28293-fb46-4fee-8da7-3393db58953c">
+              <AttributeID>PLACE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="1e5b10f8-0534-446a-bfc7-e13cd4f7e9cf">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1ac52f10-374e-4ea4-8727-68550d65531b">
+                    <TableID>dw_FACT_TABLE</TableID>
+                    <ColumnID>PLACE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="be53c357-9ca8-4a62-bfae-bec3b2f42d21">
+          <CubeDimensionID>TIME</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="7166a3f3-4029-49d1-b713-c447da31bbdf">
+              <AttributeID>TIME ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="d0d55120-519c-4fe6-a8c5-b294bf701804">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3a0a5f7f-54b1-4226-a58c-22117c702432">
+                    <TableID>dw_FACT_TABLE</TableID>
+                    <ColumnID>TIME_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="8fac320a-bb8a-4609-aae8-de818011b360">
+    <DataSourceViewID>DW_Aviation_DSV</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="3e0302f7-4a34-4832-8d6a-34d768a9f0fe">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE;
+</Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+</Cube>

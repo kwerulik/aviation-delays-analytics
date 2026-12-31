@@ -1,0 +1,325 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="11a107de-4886-4352-a76b-0619f0b4a525" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DW_Aviation_DSV</ID>
+  <Name>DW_Aviation_DSV</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="8" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-10051" scrolltop="-3948" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="33443" y="24553" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="01ee00009001b0300100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DELAY_SEVERITY" left="8812" top="6413" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="4064" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000e00f000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dw_DELAY_SEVERITY" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FACT_TABLE" left="20" top="4707" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="6392" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000f818000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dw_FACT_TABLE" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="PLACE" left="1226" top="0" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3979" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00008b0f000003090000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dw_PLACE" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="TIME" left="1088" top="12107" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="4255" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00009f1000000a100000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dw_TIME" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6112" top="6808" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK__FACT_TABL__DELAY__46E78A0C]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="2" sourceattachpoint="16" destattachpoint="31" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="8812" y="7207" />
+                    <point x="6412" y="7207" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2816" top="1808" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK__FACT_TABL__PLACE__45F365D3]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="2" sourceattachpoint="7" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="3215" y="2307" />
+                    <point x="3215" y="3507" />
+                    <point x="3216" y="3507" />
+                    <point x="3216" y="4707" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2816" top="9407" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK__FACT_TABL__TIME___44FF419A]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="2" sourceattachpoint="6" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="3215" y="12107" />
+                    <point x="3215" y="10907" />
+                    <point x="3216" y="10907" />
+                    <point x="3216" y="9707" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-10051</DiagramViewPortLeft>
+            <DiagramViewPortTop>-3948</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>DW Aviation</DataSourceID>
+  <Schema>
+    <xs:schema id="DW_Aviation_DSV" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DW_Aviation_DSV" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="411ee6c4-3b21-41de-b895-80febc45a7d4">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dw_DELAY_SEVERITY" msprop:design-time-name="bd045f6c-2fb3-4083-9a2a-2a96d2f05551" msprop:FriendlyName="DELAY_SEVERITY" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:DbTableName="DELAY_SEVERITY">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DELAY_SEVERITY_ID" msprop:FriendlyName="DELAY_SEVERITY_ID" msprop:DbColumnName="DELAY_SEVERITY_ID" msprop:design-time-name="6e4b1d1b-5f7a-4f6d-931b-1f3987659813" type="xs:int" />
+                  <xs:element name="DELAY_SEVERITY" msprop:FriendlyName="DELAY_SEVERITY" msprop:DbColumnName="DELAY_SEVERITY" msprop:design-time-name="66616503-3c85-4a01-a598-4892b0de3ef7">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_FACT_TABLE" msprop:design-time-name="37914618-d5ef-49a5-a905-d2e31df24c00" msprop:FriendlyName="FACT_TABLE" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:DbTableName="FACT_TABLE">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FACT_ID" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="FACT_ID" msprop:DbColumnName="FACT_ID" msprop:design-time-name="c996ed0d-d331-44f5-8386-c91d9229d76f" type="xs:int" />
+                  <xs:element name="TIME_ID" msprop:FriendlyName="TIME_ID" msprop:DbColumnName="TIME_ID" msprop:design-time-name="9c344df1-7ae3-4d38-94f9-5eff80a14b19" type="xs:int" />
+                  <xs:element name="PLACE_ID" msprop:FriendlyName="PLACE_ID" msprop:DbColumnName="PLACE_ID" msprop:design-time-name="4ee3ffcb-5a32-46e1-bbd2-659cad724b5d" type="xs:int" />
+                  <xs:element name="DELAY_SEVERITY_ID" msprop:FriendlyName="DELAY_SEVERITY_ID" msprop:DbColumnName="DELAY_SEVERITY_ID" msprop:design-time-name="5655a8ee-22db-4f81-a75b-d0457b4aee87" type="xs:int" />
+                  <xs:element name="DELAY_MINS" msprop:FriendlyName="DELAY_MINS" msprop:DbColumnName="DELAY_MINS" msprop:design-time-name="d61a24d2-b17b-4a5f-9160-c2157473ff72" type="xs:int" />
+                  <xs:element name="ARRIVALS" msprop:FriendlyName="ARRIVALS" msprop:DbColumnName="ARRIVALS" msprop:design-time-name="c6464274-216a-410b-9160-960e06b3d69e" type="xs:int" />
+                  <xs:element name="DELAYED_ARRIVALS" msprop:FriendlyName="DELAYED_ARRIVALS" msprop:DbColumnName="DELAYED_ARRIVALS" msprop:design-time-name="ad1b6190-9263-4e9b-b6bb-b15df535595d" type="xs:int" />
+                  <xs:element name="DELAYED_ARRIVALS_OVER_15_MINS" msprop:FriendlyName="DELAYED_ARRIVALS_OVER_15_MINS" msprop:DbColumnName="DELAYED_ARRIVALS_OVER_15_MINS" msprop:design-time-name="5af13357-2a16-4d5a-ad43-c67ddac747e2" type="xs:int" />
+                  <xs:element name="DLY_A_ACCIDENT" msprop:FriendlyName="DLY_A_ACCIDENT" msprop:DbColumnName="DLY_A_ACCIDENT" msprop:design-time-name="21bcb487-c657-4151-8879-25aee2593b4f" type="xs:int" />
+                  <xs:element name="DLY_C_ATC_CAPACITY" msprop:FriendlyName="DLY_C_ATC_CAPACITY" msprop:DbColumnName="DLY_C_ATC_CAPACITY" msprop:design-time-name="f38aad2d-73fb-4d6e-9d94-032f681ec0c4" type="xs:int" />
+                  <xs:element name="DLY_D_DEICING" msprop:FriendlyName="DLY_D_DEICING" msprop:DbColumnName="DLY_D_DEICING" msprop:design-time-name="d046e708-ca96-4007-bc6e-49f2856181f7" type="xs:int" />
+                  <xs:element name="DLY_E_EQUIP_NON_ATC" msprop:FriendlyName="DLY_E_EQUIP_NON_ATC" msprop:DbColumnName="DLY_E_EQUIP_NON_ATC" msprop:design-time-name="11e80f7d-8ecc-4c89-86fe-740fbefc4e06" type="xs:int" />
+                  <xs:element name="DLY_G_AERODROME_CAPACITY" msprop:FriendlyName="DLY_G_AERODROME_CAPACITY" msprop:DbColumnName="DLY_G_AERODROME_CAPACITY" msprop:design-time-name="980a3ff5-65fe-4ea7-a5c9-af7b94353a70" type="xs:int" />
+                  <xs:element name="DLY_I_STRIKE_ATC" msprop:FriendlyName="DLY_I_STRIKE_ATC" msprop:DbColumnName="DLY_I_STRIKE_ATC" msprop:design-time-name="fbe3cfd7-8ce3-4418-8bb1-a8c2b1afdc85" type="xs:int" />
+                  <xs:element name="DLY_M_AIRSPACE_MGMT" msprop:FriendlyName="DLY_M_AIRSPACE_MGMT" msprop:DbColumnName="DLY_M_AIRSPACE_MGMT" msprop:design-time-name="98b124e2-8ac7-46fa-be26-87dd9722b67d" type="xs:int" />
+                  <xs:element name="DLY_N_STRIKE_NON_ATC" msprop:FriendlyName="DLY_N_STRIKE_NON_ATC" msprop:DbColumnName="DLY_N_STRIKE_NON_ATC" msprop:design-time-name="b3d4c700-ac1d-4054-901d-c4143789de61" type="xs:int" />
+                  <xs:element name="DLY_O_OTHER" msprop:FriendlyName="DLY_O_OTHER" msprop:DbColumnName="DLY_O_OTHER" msprop:design-time-name="402a4899-d380-40ac-97b5-4cf61b3144ff" type="xs:int" />
+                  <xs:element name="DLY_P_SPECIAL_EVENT" msprop:FriendlyName="DLY_P_SPECIAL_EVENT" msprop:DbColumnName="DLY_P_SPECIAL_EVENT" msprop:design-time-name="ff9b31d4-7598-4164-a460-93ded1f2ef62" type="xs:int" />
+                  <xs:element name="DLY_R_ATC_ROUTEING" msprop:FriendlyName="DLY_R_ATC_ROUTEING" msprop:DbColumnName="DLY_R_ATC_ROUTEING" msprop:design-time-name="35791004-bc84-4539-9607-33b98518a4d4" type="xs:int" />
+                  <xs:element name="DLY_S_ATC_STAFFING" msprop:FriendlyName="DLY_S_ATC_STAFFING" msprop:DbColumnName="DLY_S_ATC_STAFFING" msprop:design-time-name="2a2d898c-ed74-4797-9e5f-c8148d4470e2" type="xs:int" />
+                  <xs:element name="DLY_T_EQUIP_ATC" msprop:FriendlyName="DLY_T_EQUIP_ATC" msprop:DbColumnName="DLY_T_EQUIP_ATC" msprop:design-time-name="5badb461-223e-4681-ab02-a8a11b32f085" type="xs:int" />
+                  <xs:element name="DLY_V_ENVIRONMENTAL" msprop:FriendlyName="DLY_V_ENVIRONMENTAL" msprop:DbColumnName="DLY_V_ENVIRONMENTAL" msprop:design-time-name="12c3fccf-646d-41ee-94e4-5dcb29dae709" type="xs:int" />
+                  <xs:element name="DLY_W_WEATHER" msprop:FriendlyName="DLY_W_WEATHER" msprop:DbColumnName="DLY_W_WEATHER" msprop:design-time-name="25c158ef-df01-425a-95ae-365a334e75a4" type="xs:int" />
+                  <xs:element name="DLY_NA_NOT_SPECIFIED" msprop:FriendlyName="DLY_NA_NOT_SPECIFIED" msprop:DbColumnName="DLY_NA_NOT_SPECIFIED" msprop:design-time-name="4d8909a3-5e0b-4bbb-9ecc-e0982f80dbb3" type="xs:int" />
+                  <xs:element name="DELAY_HOURS" msdata:ReadOnly="true" msprop:Description="" msprop:design-time-name="17371b4f-2db4-4ea0-9039-fb6238179186" msprop:IsLogical="True" msprop:DbColumnName="DELAY_HOURS" msprop:ComputedColumnExpression="CAST(DELAY_MINS AS FLOAT) / 60.0" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_PLACE" msprop:design-time-name="d48caaec-84ae-4437-abff-f352c30515da" msprop:FriendlyName="PLACE" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:DbTableName="PLACE">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PLACE_ID" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="PLACE_ID" msprop:DbColumnName="PLACE_ID" msprop:design-time-name="59ed1a6e-e5a1-47ba-9821-adcdc8d60537" type="xs:int" />
+                  <xs:element name="AIRPORT_CODE" msprop:FriendlyName="AIRPORT_CODE" msprop:DbColumnName="AIRPORT_CODE" msprop:design-time-name="0e8261bb-ce26-469e-ab5a-07b93fa28767">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="AIRPORT_NAME" msprop:FriendlyName="AIRPORT_NAME" msprop:DbColumnName="AIRPORT_NAME" msprop:design-time-name="fa27c129-3c2e-4182-aabc-a214013e2430">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="AIRPORT_COUNTRY" msprop:FriendlyName="AIRPORT_COUNTRY" msprop:DbColumnName="AIRPORT_COUNTRY" msprop:design-time-name="31e5e791-79c2-49ad-8cea-1cd6d2b335e4">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="REGION" msdata:ReadOnly="true" msprop:DbColumnName="REGION" msprop:IsLogical="True" msprop:ComputedColumnExpression="CASE AIRPORT_COUNTRY&#xD;&#xA;    WHEN N'Austria' THEN N'Western Europe'&#xD;&#xA;    WHEN N'Belgium' THEN N'Western Europe'&#xD;&#xA;    WHEN N'France' THEN N'Western Europe'&#xD;&#xA;    WHEN N'Germany' THEN N'Western Europe'&#xD;&#xA;    WHEN N'Ireland' THEN N'Western Europe'&#xD;&#xA;    WHEN N'Luxembourg' THEN N'Western Europe'&#xD;&#xA;    WHEN N'Netherlands' THEN N'Western Europe'&#xD;&#xA;    WHEN N'Switzerland' THEN N'Western Europe'&#xD;&#xA;    WHEN N'United Kingdom' THEN N'Western Europe'&#xD;&#xA;    WHEN N'Denmark' THEN N'Northern Europe'&#xD;&#xA;    WHEN N'Estonia' THEN N'Northern Europe'&#xD;&#xA;    WHEN N'Finland' THEN N'Northern Europe'&#xD;&#xA;    WHEN N'Latvia' THEN N'Northern Europe'&#xD;&#xA;    WHEN N'Lithuania' THEN N'Northern Europe'&#xD;&#xA;    WHEN N'Norway' THEN N'Northern Europe'&#xD;&#xA;    WHEN N'Sweden' THEN N'Northern Europe'&#xD;&#xA;    WHEN N'Albania' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Bosnia and Herzegovina' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Croatia' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Cyprus' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Greece' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Italy' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Malta' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Montenegro' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'North Macedonia' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Portugal' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Serbia' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Slovenia' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Spain' THEN N'Southern Europe'&#xD;&#xA;    WHEN N'Bulgaria' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    WHEN N'Czech Republic' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    WHEN N'Hungary' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    WHEN N'Moldova' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    WHEN N'Poland' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    WHEN N'Romania' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    WHEN N'Slovakia' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    WHEN N'Ukraine' THEN N'Central &amp; Eastern Europe'&#xD;&#xA;    ELSE N'MENA, Caucasus &amp; Turkiye'&#xD;&#xA;END" msprop:design-time-name="31911ee8-1950-4020-9dc3-31c12e3fc860" msprop:Description="">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="24" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_TIME" msprop:design-time-name="04bc9a93-eb37-4008-80e5-530d39901491" msprop:FriendlyName="TIME" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:DbTableName="TIME">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TIME_ID" msprop:FriendlyName="TIME_ID" msprop:DbColumnName="TIME_ID" msprop:design-time-name="b3729cc4-7374-4159-8b7e-1889116078d4" type="xs:int" />
+                  <xs:element name="DATE" msprop:FriendlyName="DATE" msprop:DbColumnName="DATE" msprop:design-time-name="f24ca286-ce72-4efc-ad24-6843d8afdb1a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="YEAR" msprop:FriendlyName="YEAR" msprop:DbColumnName="YEAR" msprop:design-time-name="4b13e5f2-0090-4c66-919f-c7cfdddb35e2" type="xs:int" />
+                  <xs:element name="MONTH_NUMBER" msprop:FriendlyName="MONTH_NUMBER" msprop:DbColumnName="MONTH_NUMBER" msprop:design-time-name="7893f8a0-65fa-43c4-bb0e-80c51128a803" type="xs:int" />
+                  <xs:element name="MONTH_NAME" msprop:FriendlyName="MONTH_NAME" msprop:DbColumnName="MONTH_NAME" msprop:design-time-name="bd635901-6f5b-40bc-bb33-7efc8eac8409">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DAY_OF_MONTH" msprop:FriendlyName="DAY_OF_MONTH" msprop:DbColumnName="DAY_OF_MONTH" msprop:design-time-name="195c67d1-4be9-47ca-9815-8662b0afd2e2" type="xs:int" />
+                  <xs:element name="DAY_OF_WEEK" msprop:FriendlyName="DAY_OF_WEEK" msprop:DbColumnName="DAY_OF_WEEK" msprop:design-time-name="aa84cee7-99b0-4e7e-85d0-e05b3b218946" type="xs:int" />
+                  <xs:element name="DAY_OF_WEEK_NAME" msprop:FriendlyName="DAY_OF_WEEK_NAME" msprop:DbColumnName="DAY_OF_WEEK_NAME" msprop:design-time-name="110ed047-a738-4e86-8383-2f3b63e53d92">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="QUARTER" msprop:FriendlyName="QUARTER" msprop:DbColumnName="QUARTER" msprop:design-time-name="d703847b-351d-46f3-96ea-023229c7807c" type="xs:int" />
+                  <xs:element name="DAY_TYPE" msdata:ReadOnly="true" msprop:Description="" msprop:design-time-name="25d38a5e-6d6f-4630-972a-8fbfe0626f2f" msprop:IsLogical="True" msprop:DbColumnName="DAY_TYPE" msprop:ComputedColumnExpression="CASE WHEN DAY_OF_WEEK IN (6, 7) THEN N'Weekend' ELSE N'Weekday' END">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="7" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SEASON" msdata:ReadOnly="true" msprop:Description="" msprop:design-time-name="cd00422a-e177-423b-a158-546223cc4b3d" msprop:IsLogical="True" msprop:DbColumnName="SEASON" msprop:ComputedColumnExpression="CASE&#xD;&#xA;    WHEN MONTH_NUMBER IN (12, 1, 2) THEN N'Winter'&#xD;&#xA;    WHEN MONTH_NUMBER IN (3, 4, 5) THEN N'Spring'&#xD;&#xA;    WHEN MONTH_NUMBER IN (6, 7, 8) THEN N'Summer'&#xD;&#xA;    ELSE N'Autumn'&#xD;&#xA;END">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="6" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DELAY_SEVERITY" />
+          <xs:field xpath="DELAY_SEVERITY_ID" />
+        </xs:unique>
+        <xs:unique name="dw_FACT_TABLE_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_FACT_TABLE" />
+          <xs:field xpath="FACT_ID" />
+        </xs:unique>
+        <xs:unique name="dw_PLACE_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_PLACE" />
+          <xs:field xpath="PLACE_ID" />
+        </xs:unique>
+        <xs:unique name="dw_TIME_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_TIME" />
+          <xs:field xpath="TIME_ID" />
+        </xs:unique>
+        <xs:keyref name="FK__FACT_TABL__TIME___44FF419A" refer="dw_TIME_Constraint1">
+          <xs:selector xpath=".//dw_FACT_TABLE" />
+          <xs:field xpath="TIME_ID" />
+        </xs:keyref>
+        <xs:keyref name="FK__FACT_TABL__PLACE__45F365D3" refer="dw_PLACE_Constraint1">
+          <xs:selector xpath=".//dw_FACT_TABLE" />
+          <xs:field xpath="PLACE_ID" />
+        </xs:keyref>
+        <xs:keyref name="FK__FACT_TABL__DELAY__46E78A0C" refer="Constraint1">
+          <xs:selector xpath=".//dw_FACT_TABLE" />
+          <xs:field xpath="DELAY_SEVERITY_ID" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <DW_Aviation_DSV xmlns="" />
+  </Schema>
+</DataSourceView>

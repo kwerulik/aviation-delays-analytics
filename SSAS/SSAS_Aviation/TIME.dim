@@ -1,0 +1,478 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="c1f713e2-ec36-48ab-84f4-a2140cbdafe9" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>TIME</ID>
+  <Name>TIME</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2330" scrolltop="-9218" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8954" y="23262" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01ee00009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="TIME" left="-340" top="-191" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4255" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00009f100000da120000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_TIME" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2330</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-9218</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-340</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-191</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="153">
+            <Shape Id="TIME ID" Expanded="true">
+              <Attributes>
+                <Attribute Id="TIME ID" />
+                <Attribute Id="DAY OF MONTH" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="DAY OF WEEK" Expanded="true">
+              <Attributes>
+                <Attribute Id="DAY OF WEEK" />
+                <Attribute Id="DAY TYPE" />
+              </Attributes>
+              <Position x="216" y="20" />
+            </Shape>
+            <Shape Id="MONTH NUMBER" Expanded="true">
+              <Attributes>
+                <Attribute Id="MONTH NUMBER" />
+                <Attribute Id="SEASON" />
+              </Attributes>
+              <Position x="216" y="69" />
+            </Shape>
+            <Shape Id="QUARTER" Expanded="false">
+              <Attributes>
+                <Attribute Id="QUARTER" />
+              </Attributes>
+              <Position x="412" y="69" />
+            </Shape>
+            <Shape Id="YEAR" Expanded="false">
+              <Attributes>
+                <Attribute Id="YEAR" />
+              </Attributes>
+              <Position x="216" y="143" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="a3afaf68-065f-444d-9882-797d9a5b567a">
+    <DataSourceViewID>DW_Aviation_DSV</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="72b672d2-efcc-4a94-a5b2-5750a6c62a61">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Translations>
+    <Translation dwd:design-time-name="da5560f8-454c-46d0-a358-38171bcf4f8a">
+      <Language>1045</Language>
+      <Caption>Czas</Caption>
+    </Translation>
+    <Translation dwd:design-time-name="da3c6cc3-5072-4246-a1da-787e8a8f57f9">
+      <Language>1033</Language>
+      <Caption>Time</Caption>
+    </Translation>
+  </Translations>
+  <Attributes>
+    <Attribute dwd:design-time-name="3a9e2e6f-4a5e-4856-9d4a-761098e7243c">
+      <ID>TIME ID</ID>
+      <Name>Date</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f207489a-caaa-46fd-9779-b5fe2197171f">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="eb710fce-698b-497c-8650-bda336733bc8">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>TIME_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="250980ac-6212-454e-9ba5-121d0bd67ccc">
+        <DataType>WChar</DataType>
+        <DataSize>10</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="db5d4ffd-0ee3-4a84-a715-984167933da9">
+          <TableID>dw_TIME</TableID>
+          <ColumnID>DATE</ColumnID>
+        </Source>
+      </NameColumn>
+      <Translations>
+        <Translation dwd:design-time-name="df8cf038-20af-4c7c-a95d-ec53272237c0">
+          <Language>1045</Language>
+          <Caption>Data</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="344bf782-6db6-417a-83f6-088491e51036">
+          <Language>1033</Language>
+          <Caption>Date</Caption>
+        </Translation>
+      </Translations>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="dd2e5fc2-d4ee-4e3b-be1d-bfdfa98932a8">
+          <AttributeID>YEAR</AttributeID>
+          <Name>YEAR</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6c9db303-4eb7-4aba-b7e2-aad9c7911fda">
+          <AttributeID>MONTH NUMBER</AttributeID>
+          <Name>Month</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f8edc486-ad0e-47e8-b5b2-fc7af67bf538">
+          <AttributeID>DAY OF MONTH</AttributeID>
+          <Name>DAY OF MONTH</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="7b45eed3-4d2c-4b36-a804-e02ebf1490fe">
+          <AttributeID>DAY OF WEEK</AttributeID>
+          <Name>Day of Week</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1829f965-589a-449c-84ff-fc94284cd6aa">
+      <ID>YEAR</ID>
+      <Name>YEAR</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="95d90280-5a28-42e6-b4b4-54cb4c805f8d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="754bbc8d-8fcd-4ac9-bf0e-fb347dd05931">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>YEAR</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <Translations>
+        <Translation dwd:design-time-name="3e907852-7d5b-421a-b1e0-1ab32d86f42b">
+          <Language>1045</Language>
+          <Caption>Rok</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="7a3774d7-ec0c-4538-a5ca-061051ab134b">
+          <Language>1033</Language>
+          <Caption>Year</Caption>
+        </Translation>
+      </Translations>
+      <DefaultMember></DefaultMember>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="417efe11-bdc8-483c-9fdf-affc8ce88b12">
+      <ID>QUARTER</ID>
+      <Name>QUARTER</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="57b02fb1-e33d-414f-af93-dc29e5a8a361">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="aa7eab78-efaa-4e26-841e-489f67eb329a">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>QUARTER</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <Translations>
+        <Translation dwd:design-time-name="714f18bf-cf0f-4ac3-9d8e-6241971a6536">
+          <Language>1045</Language>
+          <Caption>Kwartał</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="56ae2b6c-f4f2-4356-8673-4b7d579dcf14">
+          <Language>1033</Language>
+          <Caption>Quarter</Caption>
+        </Translation>
+      </Translations>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="91d54470-d3b1-423d-8664-cc39dfed02f8">
+      <ID>MONTH NUMBER</ID>
+      <Name>Month</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c271f54e-de04-4a7d-a5f0-f6a561344c10">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1830f336-7e2e-41be-8075-8fbc1353081f">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>MONTH_NUMBER</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="1659fce9-ae44-4a3f-bc55-d20f22939986">
+        <DataType>WChar</DataType>
+        <DataSize>20</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="9ec01a3d-1254-48ee-862f-60e835e6b22a">
+          <TableID>dw_TIME</TableID>
+          <ColumnID>MONTH_NAME</ColumnID>
+        </Source>
+      </NameColumn>
+      <Translations>
+        <Translation dwd:design-time-name="61006d35-f4a5-4740-88da-afa881d81f8f">
+          <Language>1045</Language>
+          <Caption>Miesiąc</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="9577b6fe-eacb-4fbe-94b7-f5b1801aabf8">
+          <Language>1033</Language>
+          <Caption>Month</Caption>
+        </Translation>
+      </Translations>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="7098f6e2-78c2-4eb1-be95-d9c346ff5eec">
+          <AttributeID>QUARTER</AttributeID>
+          <Name>QUARTER</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="bf54d6b5-0605-462d-b012-22f0d8f655f4">
+          <AttributeID>SEASON</AttributeID>
+          <Name>SEASON</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a79e0258-bedb-44db-8839-1cea0c3d1138">
+      <ID>DAY OF MONTH</ID>
+      <Name>DAY OF MONTH</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="53f03bbd-6a8e-4ef8-8f2e-d11efd016bc0">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a2c3ea7c-297c-4734-889c-9df17b107a21">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>DAY_OF_MONTH</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <Translations>
+        <Translation dwd:design-time-name="e646c8fe-58a2-4c09-bc46-812e481eceb1">
+          <Language>1045</Language>
+          <Caption>Dzień miesiąca</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="5eec8b39-df07-420d-89a5-82c5a8f2a97f">
+          <Language>1033</Language>
+          <Caption>Day of month</Caption>
+        </Translation>
+      </Translations>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e131bfd8-50cc-47c0-b39c-d9ccad5a1e9c">
+      <ID>DAY OF WEEK</ID>
+      <Name>Day of Week</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="04ec0668-fb3a-40ba-a0f4-0c489cc914c7">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2166a777-1845-4a41-b167-bb563cef3777">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>DAY_OF_WEEK</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="732a113b-62fb-4d6d-9d1a-926e8545d1c3">
+        <DataType>WChar</DataType>
+        <DataSize>20</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="5a84778a-2e53-47d0-b5cf-e04a7e140fd1">
+          <TableID>dw_TIME</TableID>
+          <ColumnID>DAY_OF_WEEK_NAME</ColumnID>
+        </Source>
+      </NameColumn>
+      <Translations>
+        <Translation dwd:design-time-name="faf356fc-a6d0-49c2-a789-19b6f1f358f3">
+          <Language>1045</Language>
+          <Caption>Dzień tygodnia</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="1b5abf8a-7a24-4317-9e66-90ffd20fb8c0">
+          <Language>1033</Language>
+          <Caption>Day of Week</Caption>
+        </Translation>
+      </Translations>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="1515b873-17a8-4e84-9f7e-2b195461e084">
+          <AttributeID>DAY TYPE</AttributeID>
+          <Name>DAY TYPE</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d6ffa53c-4206-422f-81b8-055fdce816e4">
+      <ID>DAY TYPE</ID>
+      <Name>DAY TYPE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4a99af05-0e92-4a49-a491-54116f177a7a">
+          <DataType>WChar</DataType>
+          <DataSize>7</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="118477aa-f363-4964-8913-c2a4d15ed209">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>DAY_TYPE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <Translations>
+        <Translation dwd:design-time-name="65ac99a8-872b-4527-b3e5-acf17fb3195a">
+          <Language>1045</Language>
+          <Caption>Typ dnia</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="6b7285cc-ebcf-4f96-90d2-d16f2845516e">
+          <Language>1033</Language>
+          <Caption>Day Type</Caption>
+        </Translation>
+      </Translations>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f22c5fce-2777-48e7-ad99-87820bbffe29">
+      <ID>SEASON</ID>
+      <Name>SEASON</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="542e3c43-496d-49cc-995d-829ba69d2b87">
+          <DataType>WChar</DataType>
+          <DataSize>6</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="587bd433-fbd8-41fd-887a-32e91b1b39cb">
+            <TableID>dw_TIME</TableID>
+            <ColumnID>SEASON</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <Translations>
+        <Translation dwd:design-time-name="8cee6029-9359-4caa-8934-87028cb22e3a">
+          <Language>1045</Language>
+          <Caption>Pora Roku</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="9900f87a-0d50-427e-ac71-f5a01063dfc6">
+          <Language>1033</Language>
+          <Caption>Season</Caption>
+        </Translation>
+      </Translations>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="e9f5faff-08c0-49e3-9f4d-48bb0363de2e">
+      <ID>Hierarchy</ID>
+      <Name>Calendar</Name>
+      <Translations>
+        <Translation dwd:design-time-name="b109bed9-5c8e-4948-b6b0-89aaf6277479">
+          <Language>1045</Language>
+          <Caption>Kalendarz</Caption>
+        </Translation>
+        <Translation dwd:design-time-name="ec2f39fb-eafe-45b9-be5d-efa95f585217">
+          <Language>1033</Language>
+          <Caption>Calendar</Caption>
+        </Translation>
+      </Translations>
+      <Levels>
+        <Level dwd:design-time-name="bcd2465f-b7ec-4c1d-83b5-2c6c77d23ad4">
+          <ID>YEAR</ID>
+          <Name>YEAR</Name>
+          <SourceAttributeID>YEAR</SourceAttributeID>
+          <Translations>
+            <Translation dwd:design-time-name="8046be5b-1cc0-4152-8e9a-6794a6ddcc2f">
+              <Language>1045</Language>
+              <Caption>Rok</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="d7543592-c75e-4aa9-a2f2-2d0a92154e77">
+              <Language>1033</Language>
+              <Caption>Year</Caption>
+            </Translation>
+          </Translations>
+        </Level>
+        <Level dwd:design-time-name="d5aa81fd-7d47-4281-9115-0fe2bf0754d4">
+          <ID>QUARTER</ID>
+          <Name>QUARTER</Name>
+          <SourceAttributeID>QUARTER</SourceAttributeID>
+          <Translations>
+            <Translation dwd:design-time-name="c6f965ae-f13c-4fcf-9023-b9ffc6fa916f">
+              <Language>1045</Language>
+              <Caption>Kwartał</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="ee1adb4d-c53f-40df-b4b4-d95be23ec97d">
+              <Language>1033</Language>
+              <Caption>Quarter</Caption>
+            </Translation>
+          </Translations>
+        </Level>
+        <Level dwd:design-time-name="f490b75d-eb80-435c-a961-c17486cfddaf">
+          <ID>Month</ID>
+          <Name>Month</Name>
+          <SourceAttributeID>MONTH NUMBER</SourceAttributeID>
+          <Translations>
+            <Translation dwd:design-time-name="d22897ac-da10-4ef1-a4c8-068a558809df">
+              <Language>1045</Language>
+              <Caption>Miesiąc</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="fe2bf8f3-f8fc-4a32-ae41-b640e71d8aa9">
+              <Language>1033</Language>
+              <Caption>Month</Caption>
+            </Translation>
+          </Translations>
+        </Level>
+        <Level dwd:design-time-name="1b120277-7341-4520-a8f5-1ba596b991c3">
+          <ID>Date</ID>
+          <Name>Date</Name>
+          <SourceAttributeID>TIME ID</SourceAttributeID>
+          <Translations>
+            <Translation dwd:design-time-name="aaf73ded-1f86-40bf-8a69-b8184b635830">
+              <Language>1045</Language>
+              <Caption>Data</Caption>
+            </Translation>
+            <Translation dwd:design-time-name="b2568ebe-8c48-476b-8bd1-ba2e832d7382">
+              <Language>1033</Language>
+              <Caption>Date</Caption>
+            </Translation>
+          </Translations>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
